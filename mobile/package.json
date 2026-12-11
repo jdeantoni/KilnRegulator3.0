@@ -11,7 +11,7 @@
     "ios": "react-native run-ios"
   },
   "dependencies": {
-    "expo": "^48.0.0",
+    "expo": "^58.1.2",
     "jest-serializer": "^23.0.1",
     "querystring": "^0.2.0",
     "react": "16.8.3",
