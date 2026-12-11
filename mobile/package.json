@@ -11,12 +11,12 @@
     "ios": "react-native run-ios"
   },
   "dependencies": {
-    "expo": "^34.0.3",
+    "expo": "^58.1.2",
     "jest-serializer": "^23.0.1",
     "querystring": "^0.2.0",
     "react": "16.8.3",
     "react-dom": "^16.9.0",
-    "react-native": "0.59.10",
+    "react-native": "0.89.0",
     "react-native-check-box": "^2.1.7",
     "react-native-color-palette": "^2.0.3",
     "react-native-dialog-input": "^1.0.7",
@@ -28,7 +28,7 @@
     "react-native-settings-list": "^1.8.0",
     "react-native-svg": "^9.9.4",
     "react-native-unimodules": "~0.5.2",
-    "react-native-web": "^0.11.7",
+    "react-native-web": "^0.21.4",
     "react-navigation": "^3.11.1",
     "react-redux": "^5.1.1",
     "react-scripts": "^3.1.1",
